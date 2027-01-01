@@ -1,0 +1,7 @@
+﻿Версия данных,Функционал,Модель sklearn,Гиперпараметры,RMSE validation,RMSE test,Статус
+Без масштабирования,MSE,LinearRegression,fit_intercept=True; без регуляризации,0.7297700982397197,0.7447312624766761,
+Без масштабирования,MAE,QuantileRegressor (τ=0.5),alpha=0; без L1-регуляризации,0.7458594014657316,0.7730699872328851,Успешно
+Без масштабирования,Huber,SGDRegressor(loss='huber'),epsilon=0.5; penalty=None; eta0=1e-07,0.9472506696268116,0.95819922868732,Обучено
+StandardScaler,MSE,LinearRegression,fit_intercept=True; без регуляризации,0.7297700982397197,0.7447312624766758,
+StandardScaler,MAE,QuantileRegressor (τ=0.5),alpha=0; без L1-регуляризации,0.7458594014657314,0.7730699872328849,Успешно
+StandardScaler,Huber,SGDRegressor(loss='huber'),epsilon=0.5; penalty=None; eta0=0.001,0.7398400761817837,0.7573260500572022,Обучено
